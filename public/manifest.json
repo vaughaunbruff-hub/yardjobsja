@@ -1,1 +1,26 @@
-
+{
+  "id": "/",
+  "name": "Yardjobsja - Find Help. Find Work.",
+  "short_name": "Yardjobsja",
+  "description": "Find trusted local help and work opportunities across Jamaica.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f5f8f5",
+  "theme_color": "#0b6b4f",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
